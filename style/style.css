@@ -1,0 +1,410 @@
+
+*{
+
+    margin: 0;
+
+    box-sizing: border-box;
+
+    padding: 0;
+
+}
+
+
+.encabezado {
+
+    padding: 20px;
+
+    height: 200px;
+
+    background-image: url(../img/img.jpg);
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    height: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+.texto{
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 1000px;
+
+}
+
+.derecha{
+
+display: block;
+
+text-align: right; 
+
+justify-content: right;  
+
+
+}
+
+header H1{
+
+    display: block;
+
+    text-align: left;
+
+    font-size: 40px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'Arial Black', Arial, sans-serif;
+
+    font-weight: bold;
+
+}
+
+header h3{
+
+    display: flex;
+
+    text-align: right;
+
+    font-size: 20px;
+
+    color: rgba(255, 255, 255, 0.808);
+
+    font-family: 'verdana', Geneva, Tahoma, sans-serif;
+
+    font-weight: bold;
+
+}
+
+.menu{
+
+    background: wheat;
+
+    padding: 10px;
+
+    height: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    
+
+}
+
+nav{
+
+    display: block;
+
+    text-align: left;
+
+    justify-content: left;
+
+    background: whitesmoke;
+
+    padding: 20px;
+
+    border: 5px solid rgb(0, 0, 0);
+
+    width: 300px;
+
+    height: auto;
+
+    margin: 10px;
+
+}
+
+a{
+
+    text-decoration: none;
+
+    color: rgba(0, 0, 0, 0.737);
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    padding: 10px;
+
+
+}
+
+hr{
+
+    border: 1px solid rgb(0, 0, 0);
+
+    width: 100%;
+
+    margin: 8px 0;
+
+}
+
+.libre{
+
+    align-items: right;
+
+    justify-content: right;
+
+    width: 700px;
+
+    height: auto;
+
+}
+
+.contenedor{
+
+    display: flex;
+
+    align-items: center;
+
+    flex-direction: column;
+
+}
+
+.t2{
+
+    display: block;
+
+    text-align: left;
+
+    font-size: 40px;
+
+    color: rgb(165, 86, 86);
+
+    font-family: 'Arial Black', Arial, sans-serif;
+
+    font-weight: bold;
+
+    margin-left: -420px;
+
+}
+
+.t3{
+
+    display: block;
+
+    text-align: left;
+
+    font-size: 40px;
+
+    color: rgb(165, 86, 86);
+
+    font-family: 'Arial Black', Arial, sans-serif;
+
+    font-weight: bold;
+
+ margin-left: -400px;
+
+}
+
+.linea{
+
+    border: 5px solid rgb(255, 255, 255);
+
+    width: 100%;
+
+    margin: 8px 0;
+
+}
+
+footer{
+
+    
+
+    background: black;
+
+    padding: 20px 10px; 
+
+    display: flex;
+
+    justify-content: space-around; 
+
+    align-items: flex-start; 
+
+    flex-wrap: wrap; 
+
+    text-align: center;
+
+    border-top: 2px solid #ccc;
+
+    height: 130px;
+
+
+}
+
+.Servicios{
+
+    display: block;
+
+    text-align: left;
+
+}
+
+.Servicios h4{
+
+    display: block;
+
+    text-align: left;
+
+    font-size: 20px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'verdana', Geneva, Tahoma, sans-serif;
+
+    font-weight: bold;
+
+    margin: 10px;
+
+}
+
+.Servicios ul{
+
+    list-style: none;
+
+}
+
+.Servicios ul li{
+
+    display: block;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'times new roman', Times, serif;
+
+    font-weight: bold;
+
+    margin: 5px;
+
+}
+
+.direccion{
+
+    display: block;
+
+    text-align: right;
+
+}
+
+.direccion h4{
+
+    display: block;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'verdana', Geneva, Tahoma, sans-serif;
+
+    font-weight: bold;
+
+}
+
+.direccion p{
+
+    display: block;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'times new roman', Times, serif;
+
+    font-weight: bold;
+
+    margin: 30px;
+
+}
+
+.contacto{
+
+    display: block;
+
+    text-align: center;
+
+}
+
+.contacto h4{
+
+    display: block;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'verdana', Geneva, Tahoma, sans-serif;
+
+    font-weight: bold;
+
+}
+
+.contacto p{
+
+    display: block;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'times new roman', Times, serif;
+
+    font-weight: bold;
+
+    margin: 5px;
+
+}
+
+.linea2{
+
+    border: 1px solid rgb(255, 255, 255);
+
+    width: 100%;
+
+    margin: 8px 0;
+
+}
+
+.copyright{
+
+    background: black ;
+
+    display: block;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'times new roman', Times, serif;
+
+    font-weight: bold;
+
+}
